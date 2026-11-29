@@ -6,7 +6,6 @@ I enjoy turning everyday friction into clean, working software. Currently comple
 
 ---
 
-
 ### 🛠️ Technical Toolkit
 
 * **Languages:** Python, Java, PHP, JavaScript, TypeScript, SQL
@@ -26,8 +25,11 @@ I enjoy turning everyday friction into clean, working software. Currently comple
   A localized cooking companion designed to reduce food waste and kitchen decision fatigue using leftover-based recipe generation (*Peti Sejuk Surprise*), an XP leveling system, and interactive JavaScript mini-games (*Chef Catch*, *Rasa Memory*, and *Bahan Misteri*).  
   `Python` `Flask` `SQLAlchemy` `OpenAI API` `JavaScript` `SQLite`
 
-
 ### 🚀 Mini Projects
+
+* **[Semak Dulu](https://github.com/iera1148/semak-dulu) — Internship Offer Safety Checker**  
+  A pause for Malaysian students who receive internship offers on WhatsApp, Telegram, or email. Paste the message or a screenshot: Gemini names what the sender is asking for and drafts a reply in English or Bahasa Malaysia, without deciding the offer is genuine.  
+  `Next.js` `TypeScript` `React` `Tailwind CSS` `Gemini AI`
 
 * **[UsSpace](https://github.com/iera1148/usspace) — Private Space for Two**  
   A mobile-first web app for exactly two people in a long-distance relationship. One invitation pairs the couple, then moods, notes, plans, memories, and manual map pins stay in sync on both phones, in English or Bahasa Malaysia.  
@@ -37,13 +39,10 @@ I enjoy turning everyday friction into clean, working software. Currently comple
   A private chat for 2 to 8 people. One player is The Mimic. Survivors finish a short task or vote out the borrowed voice before the clock ends, and friends join with a room code.  
   `React` `JavaScript` `Vite` `Vercel`
 
-
-
-
 ---
 
 ### 📬 Get in Touch
 
-* **LinkedIn:** [Izzah Atirah](https://www.linkedin.com/in/izzah-atirah-81022514a?utm_source=share_via&utm_content=profile&utm_medium=member_ios)
+* **LinkedIn:** [Izzah Atirah](https://www.linkedin.com/in/izzah-atirah-81022514a)
 
 > *"Building useful things, one commit at a time."*
