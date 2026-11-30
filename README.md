@@ -29,7 +29,6 @@ I enjoy turning everyday friction into clean, working software. Currently comple
 
 * **[Pickle!](https://github.com/iera1148/pickle) — Decision & Mini-Game Arcade**
   A colorful arcade for class, friends, and parties when nobody wants to choose. Eight games (spin wheel, coin, frog race, mystery box, lucky paw, darts, name picker, challenge roulette) wind up and slow down before the result. A host can quietly queue up to 10 outcomes, and after a name lands you keep it or take it off the list. Lists, history, and themes stay in the browser.
-  [Live](https://pickle-ruby.vercel.app)
   `React` `TypeScript` `Vite` `Tailwind CSS` `Vercel`
 
 * **[Semak Dulu](https://github.com/iera1148/semak-dulu) — Internship Offer Safety Checker**
