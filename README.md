@@ -42,7 +42,7 @@ Currently pursuing a **Bachelor of Computer Science (Hons.)** at **Universiti Te
 
   `Next.js` `React` `TypeScript` `Tailwind CSS` `Supabase` `Prisma` `Vercel` `ILMUcode`
 
-  🌐 [Live App](https://dteratak-bak.vercel.app/) | [Hackathon Submission](https://hackathon.ilmu.ai/works/70?from=my)
+  🌐 [Hackathon Submission](https://hackathon.ilmu.ai/works/70?from=my)
 
 * **[Semak Dulu](https://github.com/iera1148/semak-dulu) — Internship Offer Safety Checker**
 
